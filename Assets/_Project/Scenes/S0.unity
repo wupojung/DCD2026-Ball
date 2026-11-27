@@ -535,7 +535,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 77ac1774c6b4f644db5bafb76dda4c8a, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.5
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -646,7 +646,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fcdf822dedaa88844ae9ec0203dabd7f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioMgr
-  AudioSource: {fileID: 715106558}
+  audioSource: {fileID: 0}
 --- !u!1 &745826510
 GameObject:
   m_ObjectHideFlags: 0
